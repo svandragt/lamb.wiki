@@ -44,4 +44,5 @@ Devtools / local environments / sandbox:
 * [[Cross-posting]]
 * [[Menu Items]]
 * [[Post Types]]
+* [[Site Configuration]]
 * [[Themes]]
