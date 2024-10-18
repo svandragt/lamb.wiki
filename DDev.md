@@ -6,8 +6,12 @@ Make sure the tool's installed, then it will install prerequisites:
 
 ```shell
 ddev start
+
 # Run lamb - Change `hackme` to something more secure, this is the `/login` password!
 ddev php make-password.php hackme
+
+# reload the environment
+ddev restart
 ```
 
 ## Worfklow
