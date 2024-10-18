@@ -10,6 +10,14 @@
        of the previous step.
     2. (contributors) The file `.env` which is used to run tests by codeception.
 
+Make sure the tool's installed, then it will install prerequisites:
+
+```shell
+ddev start
+# Run lamb - Change `hackme` to something more secure, this is the `/login` password!
+ddev php make-password.php hackme
+```
+
 ## Worfklow
 
 - Run `ddev start`. The output will tell you where you can open the project.
