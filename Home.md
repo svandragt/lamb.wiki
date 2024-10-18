@@ -35,8 +35,8 @@ Containers:
 Devtools / local environments / sandbox:
 
 1. [[DDev]] local environments wrapper around Docker
-2. [[Devbox]]
-3. [[Local PHP setup]]
+2. [[Devbox]] portable, isolated, developer environments
+3. [[Local PHP setup]] diy
 
 
 ## Topics
