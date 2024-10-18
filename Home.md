@@ -77,3 +77,26 @@ uncommenting them:
 ;404_fallback = https://my.oldsite.com
 ```
 
+## Deployment options
+
+Webservers:
+
+1. [Caddy](https://github.com/svandragt/lamb/blob/main/docs/caddy.md)
+2. [Nginx](https://github.com/svandragt/lamb/blob/main/docs/nginx.md).
+
+Containers:
+
+1. [Docker](https://github.com/svandragt/lamb/blob/main/docs/docker.md)
+
+Devtools / local environments / sandbox:
+
+1. [DDev](https://github.com/svandragt/lamb/blob/main/docs/ddev.md) local environments wrapper around Docker
+2. Devbox.
+
+
+## Topics
+
+* [Cross-posting](https://github.com/svandragt/lamb/blob/main/docs/crossposting.md)
+* [Menu Items](https://github.com/svandragt/lamb/blob/main/docs/menu-items.md)
+* [Post Types](https://github.com/svandragt/lamb/blob/main/docs/post-types.md)
+* [Themes](https://github.com/svandragt/lamb/blob/main/docs/themes.md)
