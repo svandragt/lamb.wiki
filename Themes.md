@@ -18,12 +18,13 @@ separately using git.
 ## Screenshots
 
 Default:
-![theme-default](theme-default.png)
+![theme-default](https://github.com/user-attachments/assets/3d80d860-b54c-4d64-ad7b-7c548157e610)
+
 
 ---
 
 2024:
-![theme-2024](theme-2024.png)
+![theme-2024](https://github.com/user-attachments/assets/b9f55c5c-9d48-4357-a41f-ed71d21c0b0c)
 
 ## Theme documentation
 
