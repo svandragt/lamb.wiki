@@ -1,5 +1,3 @@
-# DDev
-
 ## Setup
 
 * [Install ddev](https://ddev.com/get-started/), if you haven't.
