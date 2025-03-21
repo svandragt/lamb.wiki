@@ -1,1 +1,1 @@
-[Search](https://github.com/search?q=repo%3Asvandragt%2Flamb&type=wikis)
+[Search the wiki](https://github.com/search?q=repo%3Asvandragt%2Flamb&type=wikis)
