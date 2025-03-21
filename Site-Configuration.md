@@ -10,3 +10,5 @@ uncommenting them:
 ;404_fallback = https://my.oldsite.com
 ```
 
+## Related
+* [Setting up Cross-Posting](https://github.com/svandragt/lamb/wiki/Cross-posting#setup) requires site configuration changes.
