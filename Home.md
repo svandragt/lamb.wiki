@@ -14,7 +14,7 @@ git clone --branch release https://github.com/svandragt/lamb.git
 cd lamb
 ```
 
-Lamb can be run locally with the builtin PHP webserver, or with other tooling, here are two ways to set this up:
+Lamb can be run locally with the builtin PHP webserver, or with other tooling, here are some ways to set this up:
 
 a. [DDev](https://ddev.readthedocs.io/en/stable/) -- great for convenience,<br>
 b. [Devbox](https://jetpack.io/devbox/docs/contributor-quickstart/) — great for keeping a clean local system, OR<br>
