@@ -8,7 +8,9 @@ Note that the feed system has its own rate limiting system to prevent sending to
 
 ## How-to
 
-There are many ways to call a URL periodically, for example the linux cron system can be setup as follows:
+It's your responsibility to call the endpoint periodically. If you don't have a server, you could setup a website monitor, a local scheduled task, maybe even IFTTT or Zapier. Be creative!
+
+For example the linux cron system can be setup as follows:
 
 ```
 # Schedule taks every 30 minutes
