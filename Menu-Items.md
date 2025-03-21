@@ -2,6 +2,7 @@ Lamb support menu items through the `src/config.ini` configuration file, in a se
 
 ```ini
 # Example src/config.ini
+
 [menu_items]
 Home = ?home
 About me = about-me
