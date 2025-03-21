@@ -13,3 +13,7 @@ Menu labels are used as key, whilst the value are the links. When a slug (`about
 The Home link here is a workaround for not being able to use an empty link.
 
 Links can also point to external resources.
+
+## Related
+
+* [Site Configuration](https://github.com/svandragt/lamb/wiki/Site-Configuration): More information on `config.ini`.
