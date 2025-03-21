@@ -16,8 +16,6 @@ This is a status post #hello
 
 This is a status plus YAML-parsed front-matter, this is metadata and will not be rendered.
 
-Links for statuses are derived from the title on creation. The permalink for the example below is `/about-me`.
-
 ```markdown
 ---
 title: About me
@@ -25,6 +23,8 @@ title: About me
 
 Hi I'm John Sheeple and the example author of this site.
 ```
+
+Slugs for pages are derived from the title on creation. The slug for the example above is `about-me` and the permalink is `/about-me`. _Good URLs don't change_ so although it's possible to set a slug in the front-matter, it's discouraged to do so. Instead let Lamb handle it.
 
 # System types
 
