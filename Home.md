@@ -14,11 +14,7 @@ git clone --branch release https://github.com/svandragt/lamb.git
 cd lamb
 ```
 
-Lamb can be run locally with the builtin PHP webserver, or with other tooling, here are some ways to set this up:
-
-a. [DDev](https://github.com/svandragt/lamb/wiki/DDev) -- great for convenience,<br>
-b. [Devbox](https://github.com/svandragt/lamb/wiki/Devbox) — great for keeping a clean local system, OR<br>
-c. [locally install PHP 8.2 and composer](https://github.com/svandragt/lamb/wiki/Local-PHP-setup) — great for neckbeards.<br>
+Lamb can be run locally with the builtin PHP webserver, or with other tooling.
 
 
 ## Deployment options
@@ -34,9 +30,9 @@ Containers:
 
 Devtools / local environments / sandbox:
 
-1. [[DDev]] local environments wrapper around Docker
-2. [[Devbox]] portable, isolated, developer environments
-3. [[Local PHP setup]] diy
+1. [[DDev]] local environments wrapper around Docker. Convenient.
+2. [[Devbox]] portable, isolated, developer environments. Tidy.
+3. [[Local PHP setup]] DIY. Control.
 
 
 ## Topics
