@@ -1,7 +1,7 @@
 
 ## Milestones
 
-Milestone goals can be generated using the following commands:
+[Milestone](https://github.com/svandragt/lamb/milestones) goals can be generated using the following commands:
 ```
 # Shell
 $ gh issue list --milestone "0.6.0" --json title,body | copy
