@@ -1,4 +1,4 @@
-You make sure everything is installed:
+Make sure everything is installed:
 
 ```shell
 # Install required system packages, for example on Debian Linux derivatives like Ubuntu
