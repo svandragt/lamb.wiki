@@ -12,4 +12,4 @@ composer install
 LAMB_LOGIN_PASSWORD=$(php make-password.php hackme) composer serve
 ```
 
-To facilitate debugging using XDebug, it's best to open the site as http://localhost:8747/
+**Contributors:** To facilitate debugging using XDebug, it's best to open the site as http://localhost:8747/
