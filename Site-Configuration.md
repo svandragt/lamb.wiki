@@ -12,11 +12,7 @@ posts_per_page 10;
 theme = default
 ```
 
-Optional features:
-
-```
-# 404 pages will be redirected to the same path on the specified domain.
-404_fallback = https://my.oldsite.com
-
 ## Related
 * [Setting up Cross-Posting](https://github.com/svandragt/lamb/wiki/Cross-posting#setup) requires site configuration changes.
+* [[404 Fallback]]
+* [[Menu Items]]
