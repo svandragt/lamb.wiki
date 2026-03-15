@@ -16,3 +16,4 @@ theme = default
 * [Setting up Cross-Posting](https://github.com/svandragt/lamb/wiki/Cross-posting#setup) requires site configuration changes.
 * [[404 Fallback]]
 * [[Menu Items]]
+* [[Preconnect]]
