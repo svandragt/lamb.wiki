@@ -25,6 +25,13 @@ The full default configuration (all keys commented out = use built-in defaults):
 ;;   - A full URL to an external site
 ;Source = https://github.com/svandragt/lamb
 
+[redirections]
+;; Add 301 redirects for old URL path segments.
+;; Format: <old-slug> = <destination>
+;; Destination can be a root-relative URL, a bare slug, or a full external URL.
+;old-post = /new-post
+;legacy-page = https://archive.example.com
+
 [feeds]
 ;; Add feeds whose content gets cross-posted into the blog.
 ;; Format: <name>=<url> where URL is an RSS or Atom feed.
@@ -47,4 +54,5 @@ The full default configuration (all keys commented out = use built-in defaults):
 * [Drafts](https://github.com/svandragt/lamb/wiki/Drafts): The `feeds_draft` setting controls whether ingested posts are published or saved as drafts.
 * [[Menu Items]]
 * [[Preconnect]]
+* [[Redirections]]
 * [Themes](https://github.com/svandragt/lamb/wiki/Themes): The `theme` key selects the active theme.
