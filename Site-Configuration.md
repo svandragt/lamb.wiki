@@ -1,20 +1,50 @@
 Lamb does not need a configuration file, it will run happily without it. It does provide a settings page after logging in where the instance can be configured.
 
-The defaults:
+The full default configuration (all keys commented out = use built-in defaults):
 
 ```ini
-author_email = joe.sheeple@example.com
-author_name = Joe Sheeple
-site_title = My Microblog
-posts_per_page 10;
+;; Author email in feed
+;author_email = joe.sheeple@example.com
 
-# To change themes, set to another directory within src/themes/
-theme = default
+;; Author name in feed
+;author_name = Joe Sheeple
+
+;; Title of the site, in html and feed views
+;site_title = My Microblog
+
+;; When content is not found, instead of a 404, the user is redirected to the same
+;; relative path on another site. Useful for archived or under-construction sites.
+;404_fallback = https://my.oldsite.com
+
+[menu_items]
+;; Add <label>=<url> entries. URL can be:
+;;   - A post slug, which hides the post from the feed and timeline
+;About Me = about
+;;   - A root-relative link to built-in pages
+;Subscribe = /feed
+;;   - A full URL to an external site
+;Source = https://github.com/svandragt/lamb
+
+[feeds]
+;; Add feeds whose content gets cross-posted into the blog.
+;; Format: <name>=<url> where URL is an RSS or Atom feed.
+;; Test feed compatibility at https://simplepie.org/demo/
+;lamb-releases=https://github.com/svandragt/lamb/releases.atom
+
+;; Feed-ingested posts are saved as drafts by default for editorial review.
+;; Set to false to publish feed items directly.
+;feeds_draft = false
+
+[preconnect]
+;; List external origins to preconnect to, improving load time for external resources.
+;; Format: <label>=<origin>
+;google-fonts = https://fonts.googleapis.com
+;google-fonts-static = https://fonts.gstatic.com
 ```
 
 ## Related
 * [Setting up Cross-Posting](https://github.com/svandragt/lamb/wiki/Cross-posting#setup) requires site configuration changes.
-* [Drafts](https://github.com/svandragt/lamb/wiki/Drafts): The `feed_drafts` setting controls whether ingested posts are published or saved as drafts.
+* [Drafts](https://github.com/svandragt/lamb/wiki/Drafts): The `feeds_draft` setting controls whether ingested posts are published or saved as drafts.
 * [[Menu Items]]
 * [[Preconnect]]
 * [Themes](https://github.com/svandragt/lamb/wiki/Themes): The `theme` key selects the active theme.
