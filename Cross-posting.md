@@ -25,4 +25,10 @@ this can be done is by adding a cron job on the server or via an external servic
 It's not possible to check more often than once every minute, and each feed individually will be cached for 30 minutes
 to avoid spamming the endpoint.
 
-It is your responsibility to [call the `_cron` endpoint](https://github.com/svandragt/lamb/wiki/Cron-Scheduled-Tasks), unlike other CMSes you might be used to. 
+It is your responsibility to [call the `_cron` endpoint](https://github.com/svandragt/lamb/wiki/Cron-Scheduled-Tasks), unlike other CMSes you might be used to.
+
+## Related
+
+* [Cron Scheduled Tasks](https://github.com/svandragt/lamb/wiki/Cron-Scheduled-Tasks): How to call the `/_cron` endpoint periodically.
+* [Drafts](https://github.com/svandragt/lamb/wiki/Drafts): Feed-ingested posts are saved as drafts by default.
+* [Site Configuration](https://github.com/svandragt/lamb/wiki/Site-Configuration): The `[feeds]` section is configured here.

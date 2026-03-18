@@ -34,3 +34,8 @@ The following sections of the site are special:
 - `/search/<keywords>` search the content for keywords
 - `/login` and `/logout` to login and out.
 - `/feed` for the Atom newsfeed.
+
+## Related
+
+* [Drafts](https://github.com/svandragt/lamb/wiki/Drafts): Add `draft: true` to front-matter to save a post as a draft.
+* [Menu Items](https://github.com/svandragt/lamb/wiki/Menu-Items): Page posts with slugs can be pinned as menu items.

@@ -37,6 +37,7 @@ Devtools / local environments / sandbox:
 
 ## Main Topics
 
+* [[Cron Scheduled Tasks]]
 * [[Cross-posting]]
 * [[Drafts]]
 * [[Menu Items]]
@@ -44,3 +45,4 @@ Devtools / local environments / sandbox:
 * [[Preconnect]]
 * [[Site Configuration]]
 * [[Themes]]
+* [[Upgrading]]

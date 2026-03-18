@@ -40,3 +40,7 @@ Default:
 Have a look at the pre-existing themes for examples of the above.
 
 Any suggestions to improve theming are welcomed.
+
+## Related
+
+* [Site Configuration](https://github.com/svandragt/lamb/wiki/Site-Configuration): Set the `theme` key in the config to activate a theme.

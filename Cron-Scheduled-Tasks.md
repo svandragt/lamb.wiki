@@ -16,3 +16,8 @@ For example the linux cron system can be setup as follows:
 # Schedule taks every 30 minutes
 */30 * * * * /usr/bin/curl -s https://example.com/_cron > /dev/null 2>&1
 ```
+
+## Related
+
+* [Cross-posting](https://github.com/svandragt/lamb/wiki/Cross-posting): Feed syndication that runs via the cron endpoint.
+* [Drafts](https://github.com/svandragt/lamb/wiki/Drafts): Feed-ingested posts are saved as drafts by default.

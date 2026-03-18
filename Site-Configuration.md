@@ -14,6 +14,7 @@ theme = default
 
 ## Related
 * [Setting up Cross-Posting](https://github.com/svandragt/lamb/wiki/Cross-posting#setup) requires site configuration changes.
-* [[404 Fallback]]
+* [Drafts](https://github.com/svandragt/lamb/wiki/Drafts): The `feed_drafts` setting controls whether ingested posts are published or saved as drafts.
 * [[Menu Items]]
 * [[Preconnect]]
+* [Themes](https://github.com/svandragt/lamb/wiki/Themes): The `theme` key selects the active theme.
