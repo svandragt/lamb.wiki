@@ -1,5 +1,7 @@
 Lamb does not need a configuration file, it will run happily without it. It does provide a settings page after logging in where the instance can be configured.
 
+> Note: the `[redirections]` section described below is still work in progress on the `issue-88-redirection-feature` branch. It is not available on the current `main` or `release` branches.
+
 The full default configuration (all keys commented out = use built-in defaults):
 
 ```ini
@@ -25,7 +27,8 @@ The full default configuration (all keys commented out = use built-in defaults):
 ;;   - A full URL to an external site
 ;Source = https://github.com/svandragt/lamb
 
-[redirections]
+;; Planned, not yet available on main/release:
+;[redirections]
 ;; Add 301 redirects for old URL path segments.
 ;; Format: <old-slug> = <destination>
 ;; Destination can be a root-relative URL, a bare slug, or a full external URL.
