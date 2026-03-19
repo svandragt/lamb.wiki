@@ -16,6 +16,8 @@ $ echo "LAMB_LOGIN_PASSWORD=$(docker exec -it lamb-app bash -c 'php make-passwor
 
 Your site is now ready at http://localhost
 
+Uploaded images are stored under `src/assets/` inside the app container.
+
 Errors can be inspected with `docker composer logs -f php`.
 
 ## Update Lamb

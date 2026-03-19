@@ -4,7 +4,9 @@ A working Caddyfile is provided in the project root.
 
 ## PHP-FPM
 
-The `data` and `src/assets` directory must be writable by the user php-fpm runs under, this is usually `www-data`:
+The `data` and `src/assets` directory must be writable by the user php-fpm runs under, this is usually `www-data`.
+
+`src/assets` is the runtime upload directory used for images dropped into posts. Theme CSS and application JavaScript live elsewhere and do not need to be writable at runtime.
 
 ```shell
 sudo chown $USER:www-data data -R

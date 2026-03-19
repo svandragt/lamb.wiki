@@ -29,13 +29,17 @@ Default:
 ## Theme documentation
 
 * All functions available in theme.php can be reused in the theme.
-* A theme requires a `html.php` containing the general HTML layout, and a `feed.php` file containing a feed xml file.
+* A theme does not need to provide every file. Lamb falls back to `src/themes/default/` when a file is missing in the active theme.
+* The only file path that is always expected in the active theme is `styles/styles.css`, because `the_styles()` always loads that stylesheet from the selected theme.
+* `html.php` is only needed when you want to change the outer page layout.
+* `feed.php` is only needed when you want to change the Atom feed output.
 * Use the `part($basename)` function to load any other theme includes. This enables a fallback to the default theme's
   files if the file does not exist in the theme. This makes the default theme is a requirement for the 2024 theme.
-* CSS stylesheets must be saved in a subfolder of the theme called `styles/` and loaded using `the_styles($array)`. (the
-  argument is TODO)
-* JS scripts must be saved in a subfolder of the theme called `scripts/` and loaded using `the_scripts($array)`. (The
-  argument is TODO)
+* CSS stylesheets must be saved in a subfolder of the theme called `styles/` and are loaded using `the_styles()`.
+* `the_styles()` takes no arguments and loads `styles/styles.css` from the active theme.
+* `the_scripts()` takes no arguments and loads application scripts from `src/scripts/`, not from the active theme directory.
+* `the_scripts()` always loads `src/scripts/shorthand.js`.
+* Logged-in users additionally get the admin scripts in `src/scripts/logged_in/`.
 
 Have a look at the pre-existing themes for examples of the above.
 

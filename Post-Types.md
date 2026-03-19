@@ -24,7 +24,9 @@ title: About me
 Hi I'm John Sheeple and the example author of this site.
 ```
 
-Slugs for pages are derived from the title on creation. The slug for the example above is `about-me` and the permalink is `/about-me`. _Good URLs don't change_ so although it's possible to set a slug in the front-matter, it's discouraged to do so. Instead let Lamb handle it.
+Slugs for pages are derived from the title on creation unless you explicitly provide `slug:` in the front-matter. The slug for the example above is `about-me` and the permalink is `/about-me`.
+
+A slug is preserved after creation. Changing the title later does not automatically reslug the post. _Good URLs don't change_, so although it's possible to set a slug in the front-matter when creating a page, Lamb will derive it from the title if it isn't set.
 
 # System types
 
